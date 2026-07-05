@@ -1,0 +1,7 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+openai==1.82.0
+tavily-python==0.7.2
+fastembed==0.6.1
+numpy>=1.26
+python-dotenv==1.1.0
